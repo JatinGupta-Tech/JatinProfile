@@ -1,0 +1,2 @@
+Int a,b,sum;
+sum = a+b;
